@@ -1,0 +1,13 @@
+{
+  "name": "xiaohongshu-video-transcriber-skill",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Codex Skill：半自动下载并转写指定小红书用户的视频，生成 Excel。",
+  "type": "module",
+  "scripts": {
+    "check": "node --check skills/xiaohongshu-video-transcriber/scripts/xhs_one_by_one.mjs && node --check skills/xiaohongshu-video-transcriber/scripts/build_xhs_workbook.mjs"
+  },
+  "dependencies": {
+    "puppeteer-core": "^24.32.0"
+  }
+}

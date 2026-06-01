@@ -1,0 +1,7 @@
+interface:
+  display_name: "小红书视频转写"
+  short_description: "半自动下载并转写指定用户视频"
+  brand_color: "#FF2442"
+  default_prompt: "Use $xiaohongshu-video-transcriber to download and transcribe videos from a specified Xiaohongshu user profile into an Excel workbook."
+policy:
+  allow_implicit_invocation: true

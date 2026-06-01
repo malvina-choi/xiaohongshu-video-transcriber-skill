@@ -1,0 +1,36 @@
+.DS_Store
+node_modules
+.deps/
+
+# Runtime browser/session data. May contain cookies or login state.
+chrome-xhs-session/
+*.cookies.json
+xhs_cookies.json
+xhs_logged_in_cookies.json
+
+# Local run artifacts
+tmp_media/
+transcripts/
+outputs/
+pipeline_state.json
+available_notes.json
+debug_*.html
+debug_*.png
+headers.txt
+newrank_profile.html
+xhs_profile.html
+xhs_cards_dom.json
+xhs_user_posted_api_bodies.json
+user_posted_*.json
+js/
+
+# Ad-hoc scripts generated during local runs; canonical versions live in skills/.
+/build_xhs_workbook.mjs
+/transcribe_one.py
+/xhs_one_by_one.mjs
+
+# Python and Node caches
+__pycache__/
+*.pyc
+.pytest_cache/
+package-lock.json
